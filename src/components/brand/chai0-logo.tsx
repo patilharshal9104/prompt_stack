@@ -42,7 +42,7 @@ export function Chai0Logo({ className, showWordmark = true }: Chai0LogoProps) {
       <Chai0Mark className="h-9 w-9 rounded-xl bg-foreground p-1.5 text-background shadow-sm" />
 
       {showWordmark ? (
-        <span className="text-lg font-bold tracking-tight">chai0</span>
+        <span className="text-lg font-bold tracking-tight">PS0</span>
       ) : null}
     </span>
   );
